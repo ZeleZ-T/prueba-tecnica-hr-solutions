@@ -1,0 +1,21 @@
+{
+  "name": "prueba-tecnica-hr-solutions",
+  "version": "1.0.0",
+  "description": "Esta es una solución robusta y escalable para el cálculo y gestión de ciclos de mantenimiento de maquinaria industrial. La API permite determinar los ciclos óptimos de servicio basados en dos tipos de recurrencia: cronológica (por ciclos) y por uso activo (ciclos impares).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZeleZ-T/prueba-tecnica-hr-solutions.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ZeleZ-T/prueba-tecnica-hr-solutions/issues"
+  },
+  "homepage": "https://github.com/ZeleZ-T/prueba-tecnica-hr-solutions#readme"
+}

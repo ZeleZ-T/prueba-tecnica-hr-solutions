@@ -30,7 +30,11 @@ export default class MaintenanceService {
         return output;
     }
 
-    async getMaintenancesHistory(page: number, limit: number): Promise<Maintenance[]> {
+    async getMaintenancesHistory(): Promise<Maintenance[]> {
+        return this.maintenanceRepository.getAllMaintenances();
+    }
+
+    async getMaintenancesPage(page: number, limit: number): Promise<Maintenance[]> {
         return this.maintenanceRepository.getMaintenances(page, limit);
     }
 

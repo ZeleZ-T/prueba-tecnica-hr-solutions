@@ -10,6 +10,10 @@ class MockMaintenanceRepository implements MaintenanceRepository {
         return [];
     }
 
+    async getAllMaintenances(): Promise<Maintenance[]> {
+        return [];
+    }
+
     async createMaintenance(maintenance: Maintenance): Promise<void> {
         return;
     }

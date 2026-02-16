@@ -59,4 +59,16 @@ export default class MaintenanceController {
         
         res.status(200).json(new MaintenanceResponseDTO(maintenanceCycles));
     }
+
+    async getMaintenancesHistory(req: any, res: any) {
+        const maintenances = await this.service.getMaintenancesHistory();
+        res.status(200).json(maintenances);
+    }
+
+    async getMaintenancesPage(req: any, res: any) {
+        const page = parseInt(req.params.page);
+        const limit = parseInt(req.params.limit);
+        const maintenances = await this.service.getMaintenancesPage(page, limit);
+        res.status(200).json(maintenances);
+    }
 }

@@ -5,7 +5,7 @@ export default class Maintenance {
         readonly end_cycle: number,
         readonly recurrence_type: string,
         readonly every: number,
-        readonly result: JSON,
+        readonly result: string,
         readonly created_at: Date
     ) {}
 }

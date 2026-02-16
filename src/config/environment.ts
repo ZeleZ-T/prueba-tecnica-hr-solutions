@@ -8,6 +8,11 @@ export interface Env {
 
 let cached: Env | null = null;
 
+/** Clears the cached env (for testing). */
+export function clearEnvCache(): void {
+    cached = null;
+}
+
 export function getEnv(): Env {
     if (cached !== null) {
         return cached;
